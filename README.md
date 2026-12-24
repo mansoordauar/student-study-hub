@@ -1,1 +1,1 @@
-# contri
+# student-study-hub
